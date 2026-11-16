@@ -425,6 +425,7 @@ div.chapterView {
             color:rgb(128, 127, 127);
             list-style-type: disc;
             list-style-position: inside;
+            transition-duration: 0.10s;
         }
 
         a.relevant {
