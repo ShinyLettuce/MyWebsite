@@ -1,10 +1,9 @@
 html,
 body {
-    /* width: 100%;
-    height: 100%;
-    overflow-x: hidden; */
+    overflow-x: clip;
     margin: 0;
     padding: 0;
+    border: 0;
     scroll-behavior: smooth;
 
     background: rgb(249, 248, 246);
@@ -63,9 +62,17 @@ body.rasterizer
 
 header {
     padding: 40px;
+    padding-top: 30px;
     padding-bottom: 10px;
     background: rgb(254, 253, 253);
     color: rgb(0, 0, 0);
+
+    position: sticky;
+    top: -30px;
+    z-index: 10;
+    padding-top: calc (1em + 1px);
+
+    box-shadow: 0px 0px 0px 10px rgb(249, 248, 246);
 
     cursor: default;
 
@@ -85,15 +92,16 @@ header {
         display: inline-block;
         transition: 0.2s;
     }
-    li:after{
+
+    li:after {
         content: '';
         display: block;
         border-bottom: 1px solid;
         transform: scaleX(0);
         transition: 0.2s ease-in-out;
     }
-    li:hover:after
-    {
+
+    li:hover:after {
         transform: scaleX(1);
     }
 
@@ -107,8 +115,11 @@ header {
             color: rgb(0, 0, 0);
         }
     }
-}
 
+    .isSticky {
+        background-color: red;
+    }
+}
 
 a {
     text-decoration: none;
@@ -133,7 +144,7 @@ section {
 }
 
 div.introduction {
-    position:relative;
+    position: relative;
     display: flex;
 
     padding-bottom: 30px;
@@ -144,12 +155,13 @@ div.introduction {
     border-bottom: 2px solid rgb(235, 235, 235);
     border-top: 2px solid rgb(235, 235, 235);
 
-    div.imgBorder{
-        position:absolute;
-        padding:0;
+    div.imgBorder {
+        position: absolute;
+        padding: 0;
 
         margin-top: 36px;
-        margin-bottom: 30px;;
+        margin-bottom: 30px;
+        ;
         margin-left: 35px;
         margin-right: 20px;
 
@@ -158,15 +170,16 @@ div.introduction {
         width: 170px;
         height: 170px;
         border: 1px dashed rgb(240, 233, 227);
-        border-radius:50%;
+        border-radius: 50%;
 
         transform: scale(1.5)
+    }
 
-    };
+    ;
 
-    div.imgPlanet{
-        position:absolute;
-        padding:0;
+    div.imgPlanet {
+        position: absolute;
+        padding: 0;
 
         top: 180px;
         left: 205px;
@@ -174,11 +187,12 @@ div.introduction {
         height: 35px;
         border: 1px Dashed rgba(151, 94, 80, 0.801);
         background-color: #f5f3f1;
-        border-radius:50%;
-    };
+        border-radius: 50%;
+    }
 
-    div.imgPlacement
-    {
+    ;
+
+    div.imgPlacement {
         margin-top: auto;
         margin-bottom: auto;
         margin-left: 20px;
@@ -212,8 +226,17 @@ div.introText {
 @media screen and (max-width: 1560px) {
     div.introduction {
         flex-direction: column;
+        align-items: center;
 
-        img {
+        div.imgPlacement {
+            align-items: center;
+
+            img {
+                margin: auto;
+            }
+        }
+
+        div.imgBorder {
             margin: auto;
         }
     }
@@ -234,10 +257,6 @@ div.introText {
 
 @media screen and (max-width: 700px) {
     div.introduction {
-        img {
-            width: 35vw;
-        }
-
         padding-bottom: 5vw;
         padding-top: 5vw;
     }
@@ -455,13 +474,12 @@ div.chapterView {
     bottom: 50vh;
     right: 4vw;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 18px;
 
     h5 {
         font-family: Verdana, Geneva, Tahoma, sans-serif;
         font-size: 18px;
         text-align: left;
-        color:rgb(85, 84, 84)
+        color: rgb(85, 84, 84)
     }
 
     div.chapters {
@@ -475,14 +493,14 @@ div.chapterView {
             font-family: Verdana, Geneva, Tahoma, sans-serif;
             font-size: 18px;
             background-color: rgba(0, 0, 0, 0);
-            color:rgb(128, 127, 127);
+            color: rgb(128, 127, 127);
             list-style-type: disc;
             list-style-position: inside;
             transition-duration: 0.10s;
         }
 
         a.relevant {
-            color:rgb(252, 111, 111);
+            color: rgb(252, 111, 111);
             font-size: 22px;
         }
     }
@@ -559,7 +577,7 @@ section.project {
             border-radius: 3px;
 
             background-color: rgb(241, 241, 241);
-            box-shadow: 3px 3px 3px 0 rgba(150, 150, 150);
+            box-shadow: 2px 2px 2px 0 rgba(150, 150, 150);
             cursor: pointer;
             transition-duration: 0.18s;
         }
@@ -619,7 +637,7 @@ section.project {
             display: block;
             margin-left: auto;
             margin-right: auto;
-            height: 384,75px;
+            height: 384, 75px;
             width: 684px;
         }
 
@@ -723,7 +741,7 @@ section.project {
 
         div.projectOverview {
             display: flex;
-            flex-direction: row;
+            flex-direction: column;
             align-items: flex-start;
             margin-bottom: 30px;
             margin-left: auto;
@@ -736,7 +754,7 @@ section.project {
             }
 
             div.overviewList {
-                width: 300px;
+                width: 600px;
                 margin-bottom: 0px;
                 margin-top: 0px;
 
@@ -745,12 +763,11 @@ section.project {
                     margin-bottom: 14px;
                 }
 
-                ;
-
                 li.info {
                     p {
                         margin-bottom: 12px;
                         margin-top: 12px;
+                        width: 600px;
                     }
                 }
 
@@ -775,18 +792,114 @@ section.project {
     }
 }
 
+@media screen and (max-width: 1850px) {
+    div.chapterView {
+        right: 1vw;
+        font-size: 16px;
+
+        h5 {
+            font-size: 16px;
+        }
+
+        div.chapters {
+            a {
+                font-size: 16px;
+            }
+
+            a.relevant {
+                font-size: 20px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1650px) {
+    div.chapterView {
+        right: 1vw;
+        font-size: 14px;
+        width: 250px;
+
+        h5 {
+            font-size: 14px;
+        }
+
+        div.chapters {
+            a {
+                font-size: 14px;
+            }
+
+            a.relevant {
+                font-size: 18px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1450px) {
+    div.chapterView {
+        right: 1vw;
+        font-size: 13px;
+        width: 200px;
+
+        h5 {
+            font-size: 13px;
+        }
+
+        div.chapters {
+            a {
+                font-size: 13px;
+            }
+
+            a.relevant {
+                font-size: 17px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1260px) {
+    div.chapterView {
+        right: 1vw;
+        bottom: 30vh;
+        width: 50px;
+
+        h5 {
+            display: none;
+        }
+
+        div.chapters {
+            a {
+                font-size: 20px;
+
+                span {
+                    display: none;
+                }
+
+                span:after {
+                    content: '';
+                }
+            }
+
+            a.relevant {
+                font-size: 24px;
+            }
+        }
+
+    }
+}
+
+
 @media screen and (max-width: 1100px) {
+    div.chapterView {
+        display: none;
+    }
+
     section.project {
         width: 90vw;
         margin-left: auto;
         margin-right: auto;
 
-        div.dark {
-            width: inherit;
-        }
-
         div.projectpage {
-            width: inherit;
             margin: auto;
 
             img.banner {
@@ -826,19 +939,9 @@ section.project {
                 width: 60vW;
                 height: 35vw;
             }
-        }
-    }
-}
 
-@media screen and (max-width: 950px) {
-
-    section.project {
-        div.projectpage {
-
-            div.projectOverview {
-
-                flex-direction: column;
-                width: 70vw;
+            div.overviewList {
+                width: 60vw;
 
                 li.info {
                     p {
@@ -878,6 +981,10 @@ section.project {
                 height: auto;
             }
 
+            div.awardShelf {
+                flex-direction: column;
+            }
+
             p {
                 width: 80vW;
                 font-size: 20px;
@@ -914,6 +1021,18 @@ section.project {
             div.projectOverview {
 
                 width: 80vw;
+                margin: auto;
+
+                div.overviewList{
+                    width: 80vw;
+
+                    li.info{
+                    width: auto;
+                    p{
+                        width: auto;
+                    }
+                }
+                }
             }
         }
     }
@@ -1019,34 +1138,50 @@ footer {
     background: rgb(24, 23, 23);
     color: white;
     padding: 15px;
+    border-top: 10px solid rgb(249, 248, 246);
 
-    h2 {
-        color: white;
-        font-size: 34px;
-        margin-top: 20px;
-    }
-
-    a {
-        color: white;
-    }
-
-    div.contact {
+    div.footerDiv {
         display: flex;
         flex-direction: row;
-        flex-wrap: wrap;
-        column-gap: 30px;
-        row-gap: 30px;
-
         border-bottom: 2px solid rgb(43, 43, 43);
+        margin-top: 20px;
 
-        div.contact-widget {
+        div.contactText {
             display: flex;
             flex-direction: column;
-            align-items: center;
+            margin-left: 10px;
+            margin-right: 10px;
 
-            img {
-                width: 60px;
-                height: auto;
+            h2 {
+                color: white;
+                font-size: 32px;
+                margin-bottom: 40px;
+                margin-top: 10px;
+            }
+        }
+
+        div.contact {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            column-gap: 30px;
+            row-gap: 30px;
+            margin-left: 30px;
+            margin-bottom: 25px;
+
+            a {
+                color: white;
+            }
+
+            div.contact-widget {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                img {
+                    width: 40px;
+                    height: auto;
+                }
             }
         }
     }
@@ -1054,11 +1189,32 @@ footer {
     p.copy {
         color: rgb(102, 102, 102)
     }
+}
 
-    @media screen and (min-width: 700px) {
-        div.contact {
-            width: 600px;
-            margin-left: 40px;
+@media screen and (max-width: 850px) {
+    footer {
+        div.footerDiv {
+            flex-direction: column;
+
+            div.contactText {
+                align-items: center;
+
+                p {
+                    margin-bottom: 0px;
+                    font-size: 16px;
+                }
+
+                h2 {
+                    margin-top: 5px;
+                    margin-bottom: 40px;
+                    font-size: 28px;
+                }
+            }
+
+            div.contact{
+                margin-left: auto;
+                margin-right: auto;
+            }
         }
     }
 }

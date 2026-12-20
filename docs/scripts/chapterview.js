@@ -23,7 +23,7 @@ function onLoad()
     {
         var text = headers[i].textContent.slice(1)
 
-        var fragment = create("<a><li>" + text + "</li></a>")
+        var fragment = create("<a><li><span>" + text + "</span></li></a>")
 
         fragment.children[0].href = "#" + text
         chapterView[0].appendChild(fragment);
