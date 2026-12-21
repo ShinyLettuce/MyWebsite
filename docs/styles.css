@@ -5,6 +5,7 @@ body {
     padding: 0;
     border: 0;
     scroll-behavior: smooth;
+    scroll-padding-top: 110px;
 
     background: rgb(249, 248, 246);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;

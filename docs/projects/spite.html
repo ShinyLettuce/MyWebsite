@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="initial-scale=1.0 width=device-width" />
+    <title>Jacob Engelhardt</title>
+    <link rel="stylesheet" href="../styles.css?version=15">
+    <link rel="icon" type="image/x-icon" href="../images/cubecube.png">
+</head>
+
+<body>
+    <script src="../scripts/scrollbutton.js"></script>
+    <button class="topButton" id="topButton" onClick="topFunction()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyLine points="6 11 12 5 18 11"></polyLine>
+        </svg>
+    </button>
+
+    <div class="chapterView">
+        <h5> Chapters</h5>
+        <div class="chapters">
+            <a class="relevant" href="#">
+                <li><span>Introduction</span></li>
+            </a>
+        </div>
+    </div>
+
+    <header>
+        <div class="Top">
+            <h1><a href="../index.html">Jacob Engelhardt</a></h1>
+        </div>
+        <div class="Top">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Portfolio</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../documents/CV_Jacob_Engelhardt.pdf?version=2" target="_blank">CV</a></li>
+                    <li><a href="https://www.linkedin.com/in/jacob-engelhardt-681a51248/" target="_blank"><img
+                                src="../images/linkedin-icon.png" alt=""></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="project">
+        <div class="projectpage">
+            <img class="banner" src=".././images/spitelogo.png" alt="">
+            <h2>Spite: Pandemonium</h2>
+            <p>
+                <a href="https://jacob-engelhardt.itch.io/qama" target="_blank">
+                    <button class="external"> Open Itch.io page </button>
+                </a>
+            </p>
+            <p>
+                Play as Roland the Plague Hunter, enter Belgarde and rid the city of its otherworldly disease.
+                Fight monsters, unlock abilities and defeat the source of the plague.
+            </p>
+            <p>
+                Spite: Pandemonium is a top down Diablo inspired action crawler where you fight your way through
+                a post apocalyptic medieval city. Traveling from its outskirts to the catacombs at its heart, you
+                unlock abilities and grow stronger for the final showdown against Morbus, the source of the plague.
+            </p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/IcrNbTclcyE?si=gU1N5-fcz-9mBW0J"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="projectOverview">
+                <div class="overviewList">
+                    <h4> Project Info</h4>
+                    <li class="info">
+                        <p><b>Team Size:</b> 14 (6 programmers)</p>
+                    </li>
+                    <li class="info">
+                        <p><b>Engine:</b> Box (Custom made C++ engine and editor)</p>
+                    </li>
+                    <li class="info">
+                        <p><b>Duration:</b> 14 weeks</p>
+                    </li>
+                </div>
+                <div class="overviewList">
+                    <h4> Summary of Work</h4>
+                    <li class="info">
+                        <p><b>Engine & Tool Tevelopment:</b> </p>
+                    </li>
+                    <li class="info">
+                        <p><b>Model Culling:</b> </p>
+                    </li>
+                    <li class="info">
+                        <p><b>Procedural Attack Animation:</b> </p>
+                    </li>
+                </div>
+            </div>
+        </div>
+
+        <div class="dark">
+            <div class="projectpage">
+                <h3 class="work" id="Tilemap"> Tilemap </h3>
+                <img class="content" src="../images/QamaTilePrototype.png" alt="">
+                <p>
+                    Level terrain was built in the game editor by filling in a three
+                    dimensional grid of blocks.
+                </p>
+                <p>
+                    To avoid physics based character controllers, characters were made to
+                    walk on a grid representation of the world. To create the walkable grid,
+                    the blocks placed in the editor were converted into a two dimensional
+                    tilemap where cells stored their height.
+                </p>
+                <p>
+                    Inspired by Oskar Stålberg on how to make visually appealing grids, the three dimensional grid was
+                    also used to generate a visual terrain that would feel less blocky.
+                </p>
+                <img class="content" src="../images/dualgridtweet.png" alt="">
+                <img class="content" src="../images/dualgridimg2.jpg" alt="">
+                <h4>The Visual Grid</h4>
+                <h4>The Walkable Grid</h4>
+                <p>
+                    bla bla
+                </p>
+                <img class="content" src="../images/AABBSweepTest.gif" alt="">
+                <p>
+                    bla bla
+                </p>
+            </div>
+        </div>
+        <div class="projectpage">
+            <h3> Project Reflections </h3>
+            <p>
+
+            </p>
+
+            <h4>Key Takeaways</h4>
+        </div>
+
+        <div class="projectpage">
+            <h3> Credit to the Team </h3>
+            <img class="bannerWide" src="../images/QamaCredits.png" alt="">
+        </div>
+    </section>
+   <footer>
+        <div class="footerDiv">
+
+            <div class = "contactText">
+                <p>
+                    <b>CONTACT ME</b>    
+                </p>
+                <h2>Let's have a conversation!</h2>
+            </div>
+
+            <div class="contact">
+                <div class="contact-widget">
+                    <img src="../images/mailicon.png" alt="Mail">
+                    <p>
+                        <b>je03@live.se</b>
+                    </p>
+                </div>
+                <div class="contact-widget">
+                    <img src="../images/phoneicon.png" alt="Phone">
+                    <p>
+                        <b>+46-72 272 56 61</b>
+                    </p>
+                </div>
+                <div class="contact-widget">
+                    <a href="https://www.linkedin.com/in/jacob-engelhardt-681a51248/" target="_blank">
+                        <img src="../images/linkedin-icon-white.png" alt="Linkedin">
+                    </a>
+                    <p>
+                        <a href="https://www.linkedin.com/in/jacob-engelhardt-681a51248/" target="_blank">
+                            <b>My Linkedin</b>
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <p class="copy">
+            &copy; 2027 All rights reserved
+        </p>
+    </footer>
+
+    <script src="../scripts/chapterview.js"></script>
+</body>
+
+</html>

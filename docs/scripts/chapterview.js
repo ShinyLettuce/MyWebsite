@@ -3,6 +3,7 @@ document.addEventListener('DOMContentLoaded', function(){onLoad()})
 document.addEventListener('scroll', function(){onScroll()})
 
 var headers, chapterHeaders, currentChapter;
+var scrollPadding;
 
 function create(htmlStr)
 {
@@ -19,6 +20,11 @@ function onLoad()
 {
     headers = document.getElementsByClassName("work");
     var chapterView = document.getElementsByClassName("chapters")
+    // Add padding for sticky header
+    scrollPadding = window.getComputedStyle(document.documentElement).getPropertyValue('scroll-padding-top');
+    scrollPadding = parseInt(scrollPadding, 10);
+    alert(scrollPadding);
+
     for(let i = 0; i < headers.length; i++)
     {
         var text = headers[i].textContent.slice(1)
@@ -49,7 +55,7 @@ function onScroll()
     {
          var height = headers[i].getBoundingClientRect().top - docTop
 
-         if(window.scrollY > height)
+         if(window.scrollY + (scrollPadding * 1.1) > height)
          {
             currentChapter = i + 1;
          }
