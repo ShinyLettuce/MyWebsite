@@ -1,6 +1,12 @@
 
-document.addEventListener('DOMContentLoaded', function(){onLoad()})
-document.addEventListener('scroll', function(){onScroll()})
+document.addEventListener('DOMContentLoaded', onLoad())
+document.addEventListener('scroll', onScroll())
+
+window.onpagehide = function() {
+    document.removeEventListener('DOMContentLoaded', onLoad());
+    document.removeEventListener('scroll', onScroll());
+    return;
+}
 
 var headers, chapterHeaders, currentChapter;
 var scrollPadding;
