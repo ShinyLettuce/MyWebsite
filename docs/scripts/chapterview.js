@@ -23,7 +23,6 @@ function onLoad()
     // Add padding for sticky header
     scrollPadding = window.getComputedStyle(document.documentElement).getPropertyValue('scroll-padding-top');
     scrollPadding = parseInt(scrollPadding, 10);
-    alert(scrollPadding);
 
     for(let i = 0; i < headers.length; i++)
     {
